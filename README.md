@@ -181,6 +181,7 @@ You can also add your own examples to the projects after you have completed them
 - [Git Ignore Generator](https://www.toptal.com/developers/gitignore)
 - [CORS-Tester](https://cors-error.dev/cors-tester/)
 - [TempMail10min](https://temp-mail10min.online/) - Free disposable temporary email generator for testing signup and authentication flows with 5-30 minute inboxes.
+- [github-repo-health-metrics-mcp](https://github.com/theluckystrike/github-repo-health-metrics-mcp) - Zero-key MCP server for checking GitHub repository health, release cadence, and activity metrics.
 
 ### Roadmaps 🗺️
 
