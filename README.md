@@ -181,6 +181,7 @@ You can also add your own examples to the projects after you have completed them
 - [Git Ignore Generator](https://www.toptal.com/developers/gitignore)
 - [CORS-Tester](https://cors-error.dev/cors-tester/)
 - [TempMail10min](https://temp-mail10min.online/) - Free disposable temporary email generator for testing signup and authentication flows with 5-30 minute inboxes.
+- [LogBrew](https://logbrew.co) - Error tracking, logs, traces, metrics, and product analytics with open-source SDKs, a hosted MCP server for AI agents, and a generous free tier.
 
 ### Roadmaps 🗺️
 
