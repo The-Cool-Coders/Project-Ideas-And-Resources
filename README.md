@@ -165,6 +165,7 @@ You can also add your own examples to the projects after you have completed them
 - [Logoipsum](https://logoipsum.com/)
 - [Streamlined Icons](https://streamlinehq.com/)
 - [Patterns Dev - Modern Design Patterns](https://www.patterns.dev/)
+- [SpokesX Video Bitrate & File Size Calculator](https://www.spokesx.com/tools/video-bitrate-file-size-calculator) - Free zero-upload browser calculator for sizing HTML5 video bitrates, BPP quality bands, H.264/VP9/AV1 file budgets, and first-2s LCP buffering.
 
 #### Awesome APIS for Front-End Developers
 
