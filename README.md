@@ -175,6 +175,7 @@ You can also add your own examples to the projects after you have completed them
 - [Responsive Voice API](https://responsivevoice.org/api/)
 - [Crypto Currencies API](https://www.coinapi.io/)
 - [Placeholder Image API](https://lorem.space/)
+- [Health Vietnam Medical & Nutrition MCP API](https://github.com/healthvietnam/healthvietnam.com)
 
 #### Awesome Dev Tools
 
