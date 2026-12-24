@@ -175,6 +175,7 @@ You can also add your own examples to the projects after you have completed them
 - [Responsive Voice API](https://responsivevoice.org/api/)
 - [Crypto Currencies API](https://www.coinapi.io/)
 - [Placeholder Image API](https://lorem.space/)
+- [FinHot Financial News API](https://finhot.wangdada8208.xyz/en/agent) - Free, zero-auth bilingual (EN/ZH) China and global financial news REST API (OpenAPI 3.1), RSS feeds, and Streamable HTTP MCP server.
 
 #### Awesome Dev Tools
 
