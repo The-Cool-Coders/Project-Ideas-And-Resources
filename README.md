@@ -48,6 +48,7 @@ required to complete them.
 | [Password Generator](https://www.youtube.com/watch?v=SwgBZ0BQNLQ) | Password Generator App using Python | 1-Beginner |
 | [PDF to Audio Book Converter](https://www.youtube.com/watch?v=kyZ_5cvrXJI&list=WL&index=18) | PDF to Audio Book using Python | 1-Beginner |
   [Expense Tracker App](https://www.youtube.com/watch?v=gstzPdGYrgI) | Expense Tracker App using  HTML, CSS & JavaScript  | 1-Beginner |
+| [Café Sales Dashboard](https://github.com/jasonjin-ai/easy-vibe/blob/d84ef1498d0bbe3cd85db075b0603e48ef113f89/user-cases/dsh-explore/three-cafes/README.md) | Filter eight weeks of sales by store and reconcile the totals with vanilla JavaScript. | 1-Beginner |
 
 
 ### Tier-2: Intermediate Projects
