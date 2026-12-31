@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Desk Dashboard</title>
+
+<style>
+body {
+  margin: 0;
+  background: #10131c;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+}
+
+.dashboard {
+  background: #202638;
+  padding: 35px;
+  border-radius: 20px;
+  text-align: center;
+  width: 280px;
+  box-shadow: 0 10px 40px #0008;
+}
+
+#clock {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+#date {
+  color: #aab4ca;
+  margin: 10px;
+}
+
+.status {
+  color: #62e6a5;
+  margin-top: 20px;
+}
+
+button {
+  background: #687cff;
+  color: white;
+  border: 0;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+<div class="dashboard">
+  <h2>MY DASHBOARD</h2>
+
+  <div id="clock">00:00:00</div>
+  <div id="date"></div>
+
+  <p class="status">● SYSTEM ONLINE</p>
+
+  <button onclick="changeTheme()">
+    Change theme
+  </button>
+</div>
+
+<script>
+function updateClock() {
+  const now = new Date();
+
+  document.getElementById("clock")
+    .textContent = now.toLocaleTimeString();
+
+  document.getElementById("date")
+    .textContent = now.toDateString();
+}
+
+let dark = true;
+
+function changeTheme() {
+  dark = !dark;
+
+  document.body.style.background =
+    dark ? "#10131c" : "#e5e9f2";
+
+  document.body.style.color =
+    dark ? "white" : "#10131c";
+}
+
+updateClock();
+setInterval(updateClock, 1000);
+</script>
+</body>
+</html>
